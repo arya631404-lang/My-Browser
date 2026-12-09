@@ -12,7 +12,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract BottomNavBrowser_v8.zip
+      - name: Extract BottomNavBrowser_v9.zip
         run: |
           mkdir -p extracted
           unzip -o BottomNavBrowser_v6.zip -d extracted
